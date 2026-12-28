@@ -7,8 +7,8 @@
    buttons and phone links stay hidden and visitors use the quote form.
    ============================================================ */
 window.SITE_CONFIG = {
-  PHONE_DISPLAY: "PHONE_PLACEHOLDER",
-  PHONE_TEL: "PHONE_PLACEHOLDER"
+  PHONE_DISPLAY: "(864) 515-4308",
+  PHONE_TEL: "+18645154308"
 };
 
 (function () {
