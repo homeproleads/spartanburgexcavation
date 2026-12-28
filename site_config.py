@@ -1,0 +1,173 @@
+"""Site config for spartanburgexcavation.com (Spartanburg / Spartanburg County, South Carolina) - excavation, grading, land clearing, drainage."""
+
+CITY_GRADING = ("City of Spartanburg Site Grading Permit Application", "https://www.cityofspartanburg.org/FormCenter/Building-Inspections-9/Site-Grading-Permit-Application-86")
+SC_SW = ("Spartanburg County Stormwater", "https://www.spartanburgcounty.gov/193/Stormwater")
+SC_DEV = ("Spartanburg County Development Services", "https://www.spartanburgcounty.gov/167/Development-Services")
+SC_DRIVE = ("Spartanburg County Driveway Access Permit", "https://www.spartanburgcounty.gov/DocumentCenter/View/104/Driveway-Access-Permit")
+DES_CGP = ("SC Department of Environmental Services, stormwater construction activities", "https://des.sc.gov/programs/bureau-water/stormwater/stormwater-construction-activities")
+DES_1TO2 = ("SC Department of Environmental Services, 1 to 2 acres of land disturbance", "https://des.sc.gov/programs/bureau-water/stormwater/stormwater-construction-activities/1-2-acres-land-disturbance")
+SCDOT = ("SCDOT encroachment permits", "https://www.scdot.org/business/permits.aspx")
+SCFC = ("South Carolina Forestry Commission, fire and burning", "https://www.scfc.gov/protection/fire-burning/")
+LLR = ("South Carolina LLR license lookup", "https://verify.llronline.com/LicLookup/LookupMain.aspx")
+CLB = ("SC Contractor's Licensing Board licensure", "https://llr.sc.gov/clb/clb_licensure.aspx")
+
+STATE_SW = ("At the state level, the SC Department of Environmental Services says construction activities such as clearing, grading, excavating, and filling that disturb one acre or more, "
+            "or less than one acre within a larger common plan of development or sale such as a subdivision, must have stormwater permit coverage before land disturbance begins.")
+
+UNINC = ("{n} is unincorporated, so Spartanburg County handles local permitting rather than a city. The county's Stormwater department directs land development, plan review, and permit questions to its Development Services page, "
+         "and the county publishes a Storm Water Management Ordinance. The county's Development Services page lists a Permit Application for Land Disturbance Less Than One (1) Acre, whose options include clearing and grubbing, so smaller projects can still involve a county land disturbance permit. Ask Spartanburg County Development Services what your project needs. " + STATE_SW)
+
+CONFIG = dict(
+  domain="spartanburgexcavation.com",
+  name="Spartanburg Excavation",
+  city="Spartanburg", county="Spartanburg County", state="South Carolina", state_abbr="SC",
+  phone_display="", phone_tel="",
+  form_subject="New Spartanburg excavation lead",
+  contractor_plural="excavation contractors", contractor_singular="excavation contractor",
+  credential="licensed", audience="property owners",
+  service_label="Excavation", service_summary="excavation, grading, land clearing, drainage and French drains, driveways, foundation and utility digging, and ponds",
+  home_title="Excavation & Grading in Spartanburg, SC | Free Quotes from Local Contractors",
+  home_desc="Get free quotes for excavation, grading, land clearing, drainage, driveways, and foundation digging in Spartanburg, SC. Spartanburg Excavation is an independent referral service connecting property owners with local excavation contractors.",
+  home_h1="Excavation, Grading &amp; Land Clearing in Spartanburg, SC",
+  services_link_text="See Excavation Services",
+  cta_h2="Ready to Start Your Excavation Project?",
+  area_h1_prefix="Excavation & Grading",
+  area_intro_h2="Excavation",
+  area_permit_h2="Grading, Stormwater &amp; Driveway Permits",
+  details_placeholder="Project size, slope or drainage issues, trees, driveway length, access, anything else",
+  budget_options=["Under $5,000", "$5,000 - $15,000", "$15,000 - $30,000", "$30,000 - $60,000", "Over $60,000"],
+  license_footer="Contractor licensing can be verified with the South Carolina Department of Labor, Licensing and Regulation (LLR), including the Contractor's Licensing Board and the Residential Builders Commission.",
+  license_verify_phrase="verify each contractor's South Carolina license with LLR (the Contractor's Licensing Board or the Residential Builders Commission)",
+  hero_lead="Tell us about your excavation or grading project and we'll connect you with local excavation contractors who serve Spartanburg and nearby communities. Free quotes, no obligation.",
+  home_services_h2="Excavation Projects We Help Spartanburg-Area Owners Plan",
+  home_local_h2="What to Know Before Excavating or Grading in Spartanburg County",
+  home_local_html="""<p>The Upstate has rolling terrain and clay soils, so grading, drainage, and erosion control are common parts of excavation projects around Spartanburg. Which permits apply depends first on whether the property is inside a city or town or in unincorporated Spartanburg County.</p>
+<p>Inside the City of Spartanburg, the city publishes a Site Grading Permit Application through its Building Inspections form center. The application lists a minimum permit fee of $50, asks for the contractor's SC LLR license number and classification, and says no permit will be processed before the contractor has a current City of Spartanburg business license. It also notes that retaining walls and some utility work need separate applications.</p>
+<p>In unincorporated Spartanburg County, the county's Stormwater department directs land development, plan review, and permit questions to its Development Services page, and the county publishes a Storm Water Management Ordinance. The county's Development Services page lists a Permit Application for Land Disturbance Less Than One (1) Acre, with options that include clearing and grubbing, and the fee schedule attached to that application (effective July 1, 2022) lists a $50 per lot plan review fee for residential lot development, summary plat review, and/or lot grading that does not include new road or stormwater infrastructure review. Fees can change, so confirm current requirements and fees with the county.</p>
+<p>State stormwater rules also apply: the SC Department of Environmental Services says construction activities such as clearing, grading, excavating, and filling that disturb one acre or more, or less than one acre within a larger common plan of development or sale, must have stormwater permit coverage before land disturbance begins.</p>
+<p>Driveways matter too. The South Carolina Department of Transportation issues encroachment permits for work within SCDOT-maintained rights-of-way and says there are no fees for an SCDOT encroachment permit. Spartanburg County publishes a Driveway Access Permit for county roads.</p>
+<p class="fine">Sources: <a href="https://www.cityofspartanburg.org/FormCenter/Building-Inspections-9/Site-Grading-Permit-Application-86" rel="nofollow noopener" target="_blank">City of Spartanburg Site Grading Permit Application</a>; <a href="https://www.spartanburgcounty.gov/193/Stormwater" rel="nofollow noopener" target="_blank">Spartanburg County Stormwater</a>; <a href="https://des.sc.gov/programs/bureau-water/stormwater/stormwater-construction-activities" rel="nofollow noopener" target="_blank">SC DES stormwater construction activities</a>; <a href="https://www.scdot.org/business/permits.aspx" rel="nofollow noopener" target="_blank">SCDOT encroachment permits</a>.</p>""",
+  cta_text="Send one request and get connected with a local excavation contractor serving Spartanburg and Spartanburg County.",
+  hire_cards=[
+    ("Check licensing", "South Carolina's Contractor's Licensing Board, part of LLR, licenses general contractors in classifications that include grading. The City of Spartanburg's grading permit application asks for the contractor's SC LLR license number and classification. Ask what license the contractor holds and look it up with LLR."),
+    ("Ask for proof of insurance", "Request a current certificate of general liability insurance, and workers' compensation coverage where it applies."),
+    ("Get the scope in writing", "Compare written quotes that spell out excavation, grading, hauling or importing dirt, rock removal, drainage work, erosion controls, permits, and payment schedule."),
+    ("Confirm who handles permits", "City grading permits, county or state stormwater review, and driveway encroachment permits can involve different offices. Make sure the quote says who is responsible."),
+  ],
+  project_types=["Excavation", "Grading / land leveling", "Land clearing", "Drainage / French drain", "Driveway installation / repair",
+                 "Foundation / footing excavation", "Utility trenching", "Pond digging"],
+  services=[
+    ("Excavation", "Digging and moving earth for homesites, additions, foundations, drainage features, and other projects. Ask what soil and rock the contractor expects to encounter and whether hauling excess dirt away is included."),
+    ("Grading &amp; Land Leveling", "Shaping the ground so water drains away from buildings and does not collect in low spots or flow onto neighboring property. Final grading smooths the site and sets drainage swales."),
+    ("Land Clearing", "Removing trees, brush, and stumps before grading or construction. Ask how stumps and debris will be handled, and whether cleared vegetation will be hauled away or burned."),
+    ("Drainage &amp; French Drains", "Fixing standing water and runoff problems with grading, swales, French drains, or other drainage work. Ask the contractor to explain where the water will go."),
+    ("Driveways", "Building or repairing gravel and dirt driveways, including grading and drainage. A driveway that connects to a state-maintained road needs an SCDOT encroachment permit, and Spartanburg County publishes a Driveway Access Permit for county roads."),
+    ("Foundation &amp; Footing Excavation", "Digging for foundations, footings, basements, and slabs. Coordinating excavation with the builder's plans helps avoid rework."),
+    ("Utility Trenching", "Digging trenches for water, sewer, electrical, or drainage lines. Call 811 before digging so underground utilities can be marked."),
+    ("Ponds", "Digging or cleaning out ponds on rural property. Larger pond projects can disturb enough land to trigger stormwater review, so ask the contractor what permits may apply."),
+  ],
+  services_title="Excavation Services in Spartanburg, SC: Grading, Land Clearing, Drainage & Driveways",
+  services_desc="Compare excavation, grading, land clearing, drainage, driveways, foundation digging, trenching, and ponds in Spartanburg and Spartanburg County, SC. Get connected with local excavation contractors.",
+  services_lead="A plain-language guide to the excavation and grading projects Spartanburg-area property owners commonly ask about. Spartanburg Excavation is an independent referral service that connects you with local contractors who do this work.",
+  services_extra_html="""<section class="svc"><h2>Planning Excavation in Spartanburg County</h2>
+<p>Before digging, find out whether the property is inside the City of Spartanburg or another city or town, or in unincorporated Spartanburg County, and estimate how much land will be disturbed. Inside the city, a Site Grading Permit may be required. For larger projects, state stormwater permit coverage applies to construction activities that disturb one acre or more, or less than one acre within a larger common plan of development. If cleared vegetation will be burned in an unincorporated area next to woods, brush, or grassland, the SC Forestry Commission says notification is required before a land clearing burn.</p>
+<p class="fine">Sources: <a href="https://www.cityofspartanburg.org/FormCenter/Building-Inspections-9/Site-Grading-Permit-Application-86" rel="nofollow noopener" target="_blank">City of Spartanburg Site Grading Permit Application</a>; <a href="https://des.sc.gov/programs/bureau-water/stormwater/stormwater-construction-activities" rel="nofollow noopener" target="_blank">SC DES stormwater construction activities</a>; <a href="https://www.scfc.gov/protection/fire-burning/" rel="nofollow noopener" target="_blank">SC Forestry Commission, fire and burning</a>.</p></section>""",
+  areas_title="Excavation Service Areas Around Spartanburg, SC | Grading, Drainage & Land Clearing",
+  areas_desc="Excavation, grading, land clearing, drainage, and driveways across Spartanburg, Boiling Springs, Greer, Duncan, Lyman, Inman, Moore, and Roebuck in Spartanburg County, SC.",
+  areas_lead="Spartanburg Excavation connects property owners with local excavation contractors across Spartanburg and Spartanburg County. Choose your area for local notes on permits and site conditions.",
+  areas=[
+    dict(slug="spartanburg", name="Spartanburg", county="Spartanburg County",
+      intro="Spartanburg is the county seat and the center of the Upstate's I-85 corridor, with established neighborhoods, infill lots, and commercial and residential growth around the city. Excavation projects here range from grading and drainage fixes on existing lots to digging for new construction.",
+      permit="Inside Spartanburg city limits, the City of Spartanburg publishes a Site Grading Permit Application. It lists a minimum permit fee of $50, asks for the contractor's SC LLR license number and classification, and says no permit will be processed until the contractor has a current City of Spartanburg business license. Properties outside city limits fall under Spartanburg County or another municipality. " + STATE_SW,
+      permit_src=CITY_GRADING,
+      notes=["Confirm whether your property is inside Spartanburg city limits.",
+             "On established lots, ask how grading will keep runoff from flowing onto neighboring properties.",
+             "Call 811 before digging so underground utilities can be marked."]),
+    dict(slug="boiling-springs", name="Boiling Springs", county="Spartanburg County (unincorporated)",
+      intro="Boiling Springs is a large unincorporated community north of Spartanburg with many subdivisions and growing residential areas. Excavation and grading projects here often involve homesites, drainage corrections, and driveways.",
+      permit=UNINC.format(n="Boiling Springs"),
+      permit_src=SC_SW,
+      notes=["If your lot is in a subdivision, ask whether the subdivision's approved plans affect grading or drainage.",
+             "Ask how erosion and sediment will be controlled on sloped lots.",
+             "For a new driveway, find out whether the road is county- or state-maintained."]),
+    dict(slug="greer", name="Greer", county="Spartanburg County / Greenville County",
+      intro="Greer straddles the Spartanburg and Greenville county line west of Spartanburg, with established neighborhoods and rapid residential and commercial growth. Excavation projects here can include grading, drainage, and preparing homesites.",
+      permit="Greer includes land in both Spartanburg and Greenville counties, and permitting depends on whether the property is inside Greer city limits and which county it is in. Confirm the jurisdiction for your address before starting work. " + STATE_SW,
+      permit_src=DES_CGP,
+      notes=["Confirm whether your property is inside Greer city limits and which county it is in.",
+             "Ask contractors how they will manage runoff during grading.",
+             "Get written quotes that say who is responsible for permits."]),
+    dict(slug="duncan", name="Duncan", county="Spartanburg County",
+      intro="Duncan is a small town southwest of Spartanburg near I-85, surrounded by residential neighborhoods and unincorporated areas. Excavation work here often includes grading, drainage, and driveway projects.",
+      permit="Inside Duncan town limits, the town handles local permitting. Nearby unincorporated areas fall under Spartanburg County, whose Stormwater department directs land development and permit questions to its Development Services page. " + STATE_SW,
+      permit_src=SC_SW,
+      notes=["Confirm whether your property is inside Duncan town limits or in unincorporated Spartanburg County.",
+             "Ask how drainage will be directed away from the home.",
+             "For driveways onto state roads, ask about the SCDOT encroachment permit."]),
+    dict(slug="lyman", name="Lyman", county="Spartanburg County",
+      intro="Lyman is a small town southwest of Spartanburg near Duncan and Wellford, with residential streets and nearby growth along the I-85 corridor. Excavation projects here can include grading, drainage, and utility trenching.",
+      permit="Inside Lyman town limits, the town handles local permitting. Nearby unincorporated areas fall under Spartanburg County, whose Stormwater department directs land development and permit questions to its Development Services page. " + STATE_SW,
+      permit_src=SC_SW,
+      notes=["Confirm whether your property is inside Lyman town limits or in unincorporated Spartanburg County.",
+             "Call 811 before trenching or digging.",
+             "Ask contractors how they will control erosion during work."]),
+    dict(slug="inman", name="Inman", county="Spartanburg County",
+      intro="Inman is a town north of Spartanburg surrounded by rural land, farms, and residential areas. Excavation projects here can include grading homesites, clearing land, building driveways, and digging ponds.",
+      permit="Inside Inman town limits, the town handles local permitting. Surrounding unincorporated areas fall under Spartanburg County, whose Stormwater department directs land development and permit questions to its Development Services page. " + STATE_SW,
+      permit_src=SC_SW,
+      notes=["Confirm whether your property is inside Inman town limits or in unincorporated Spartanburg County.",
+             "On rural parcels, ask how cleared trees, stumps, and debris will be handled.",
+             "For long driveways, ask about drainage culverts where the driveway crosses ditches."]),
+    dict(slug="moore", name="Moore", county="Spartanburg County (unincorporated)",
+      intro="Moore is an unincorporated community south of Spartanburg with subdivisions, established neighborhoods, and rural properties. Excavation and grading projects here often involve drainage problems, driveways, and preparing a homesite.",
+      permit=UNINC.format(n="Moore"),
+      permit_src=SC_SW,
+      notes=["Ask contractors to explain where water will go after grading or drainage work.",
+             "Find out whether your road is county- or state-maintained before planning a driveway.",
+             "Share any plans for buildings or additions so excavation matches them."]),
+    dict(slug="roebuck", name="Roebuck", county="Spartanburg County (unincorporated)",
+      intro="Roebuck is an unincorporated community southeast of Spartanburg with a mix of residential neighborhoods, rural homesites, and farmland. Excavation projects here can include grading, land clearing, drainage, and pond work.",
+      permit=UNINC.format(n="Roebuck"),
+      permit_src=SC_SW,
+      notes=["On larger rural parcels, estimate the disturbed acreage, since state stormwater coverage applies at one acre or more.",
+             "If cleared vegetation will be burned next to woods, brush, or grassland, the SC Forestry Commission says notification is required before a land clearing burn.",
+             "Ask how excess dirt will be used on site or hauled away."]),
+  ],
+  faq_title="Excavation FAQ for Spartanburg, SC: Grading Permits, Stormwater & Driveway Permits",
+  faq_desc="Answers about City of Spartanburg site grading permits, state stormwater coverage, driveway encroachment permits, burning cleared debris, and hiring excavation contractors in Spartanburg County, South Carolina.",
+  faq_h1="Excavation FAQ: Spartanburg &amp; Spartanburg County",
+  faq_lead="Common questions about grading permits, stormwater rules, driveways, and hiring for excavation in the Spartanburg area.",
+  faqs=lambda D: [
+    ("Do I need a grading permit in the City of Spartanburg?",
+     "The City of Spartanburg publishes a Site Grading Permit Application through its Building Inspections form center. The application lists a minimum permit fee of $50, asks for the contractor's SC LLR license number and classification, and says no permit will be processed before the contractor obtains a current City of Spartanburg business license. It also notes that retaining walls and some utility work require separate applications. Contact the city to confirm what your project needs.",
+     [CITY_GRADING]),
+    ("What about excavation in unincorporated Spartanburg County?",
+     "Spartanburg County's Stormwater department directs land development, plan review, and permit questions to its Development Services page, and the county publishes a Storm Water Management Ordinance. The county's Development Services page lists a Permit Application for Land Disturbance Less Than One (1) Acre, whose options include clearing and grubbing, so smaller projects can still involve a county land disturbance permit. The fee schedule attached to that application, effective July 1, 2022, lists a $50 per lot plan review fee for residential lot development, summary plat review, and/or lot grading that does not include new road or stormwater infrastructure review. Ask Spartanburg County Development Services what your project needs before work starts.",
+     [SC_SW, SC_DEV]),
+    ("When does a project need state stormwater permit coverage?",
+     "The SC Department of Environmental Services says construction activities such as clearing, grading, excavating, and filling that disturb one acre or more, or less than one acre within a larger common plan of development or sale, must have coverage under the state's Construction General Permit before land disturbance begins. For sites disturbing 1 to 2 acres, DES describes a simplified stormwater management and sediment control plan and a simplified Stormwater Pollution Prevention Plan.",
+     [DES_CGP, DES_1TO2]),
+    ("Do I need a permit for a new driveway?",
+     "It depends on the road. SCDOT issues encroachment permits for work within SCDOT-maintained rights-of-way and says there are no fees for an SCDOT encroachment permit. Spartanburg County publishes a Driveway Access Permit for county roads. Ask which agency maintains your road.",
+     [SCDOT, SC_DRIVE]),
+    ("Can cleared trees and brush be burned?",
+     "Possibly, but rules apply. The SC Forestry Commission says state law requires notification before outdoor burning in unincorporated areas. For land clearing or construction burns adjacent to woods, brush, or grassland, the Forestry Commission must be notified before burning vegetative material, and those burns must comply with SC DES Regulation 61-62.2. The state notification law does not apply inside town or city limits, but city ordinances may regulate burning.",
+     [SCFC]),
+    ("Is Spartanburg Excavation a contractor?",
+     "No. " + D + " We do not perform excavation, grading, or clearing, and we do not provide quotes ourselves. Contractors you are connected with set their own prices and terms.",
+     []),
+    ("How do I check an excavation contractor's license?",
+     "South Carolina contractor licensing is handled by the Department of Labor, Licensing and Regulation (LLR). The Contractor's Licensing Board licenses general contractors in classifications that include grading. Ask for the license and verify it through LLR's online lookup.",
+     [CLB, LLR]),
+    ("What does it cost to use this referral service?",
+     "Nothing. Requesting quotes through this site is free for property owners.",
+     []),
+  ],
+  cost_html="",
+  theme=dict(primary="#8a4b1f", primary_light="#c07a3a", css_replacements=[
+    ("#0b6e8a", "#8a4b1f"), ("#084f64", "#633513"), ("#19a7c9", "#c07a3a"), ("#e6f5f8", "#f6efe7"),
+    ("#0a8aa8", "#a35f2a"), ("#9fd8e6", "#e6c9a8"), ("#eaf6f9", "#f8f2eb"), ("#102a33", "#2e2118"),
+    ("#173a45", "#3d2d21"), ("#bfe6f0", "#ecd6bf"), ("#d6e3e7", "#e8dfd6")]),
+  favicon_svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#8a4b1f"/><path d="M10 46h44" stroke="#f3efe6" stroke-width="4" stroke-linecap="round"/><path d="M20 44 40 18l6 5-18 21z" fill="#d9c27a"/><path d="M38 16l10-4 4 8-8 4z" fill="#f3efe6"/></svg>\n',
+  og_line1="Excavation & Grading",
+)
